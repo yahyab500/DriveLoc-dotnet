@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DriveLoc.Core/DriveLoc.Core.csproj" />
+    <Project Path="src/DriveLoc.Data/DriveLoc.Data.csproj" />
+    <Project Path="src/DriveLoc.Infrastructure/DriveLoc.Infrastructure.csproj" />
+    <Project Path="src/DriveLoc.Tools/DriveLoc.Tools.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DriveLoc.Tests/DriveLoc.Tests.csproj" />
+  </Folder>
+</Solution>
