@@ -1,0 +1,22 @@
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# Compilation
+bin/
+obj/
+TestResults/
+
+# Configuration locale et secrets (ne JAMAIS committer)
+appsettings.Development.json
+*.local.json
+.env
+
+# Donnees locales
+logs/
+*.log
+*.db
+storage/
+uploads/
