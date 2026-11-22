@@ -1,0 +1,27 @@
+# Compile la solution et lance les tests a chaque push et a chaque Pull Request.
+name: CI
+
+on:
+  push:
+    branches: [ main, dev ]
+  pull_request:
+    branches: [ main, dev ]
+
+jobs:
+  build:
+    runs-on: windows-latest   # Windows car le back-office est en WPF
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Restore
+        run: dotnet restore DriveLoc.slnx
+
+      - name: Build
+        run: dotnet build DriveLoc.slnx --no-restore --configuration Release
+
+      - name: Tests
+        run: dotnet test DriveLoc.slnx --no-build --configuration Release
